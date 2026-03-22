@@ -1,24 +1,170 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Terms & Usage</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Legal | SP-Studio's™</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    background: #f5f7fb;
+    color: #1f2937;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #111827;
+    color: white;
+    padding: 15px 40px;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+/* TAB BUTTONS */
+.tab-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.tab-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #e5e7eb;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.tab-button.active {
+    background: #2563eb;
+    color: white;
+}
+
+/* MAIN CONTAINER */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* HEADINGS */
+h1 { font-size: 32px; margin-top: 0; }
+h2 { margin-top: 30px; color: #111827; }
+p { line-height: 1.7; color: #4b5563; }
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.footer a {
+    color: #2563eb;
+    text-decoration: none;
+}
+</style>
 </head>
+<body>
 
-<body style="font-family:Arial;max-width:800px;margin:auto;padding:20px;">
+<div class="navbar">SP-Studio's™ Services</div>
 
-<h1>🔒 Terms & Usage</h1>
+<div class="tab-container">
+    <button class="tab-button active" onclick="showTab('terms')">Terms of Service</button>
+    <button class="tab-button" onclick="showTab('privacy')">Privacy Policy</button>
+</div>
 
-<p>By using this Discord server and verification system, you agree to:</p>
+<div class="container">
+    <!-- Terms of Service -->
+    <div id="terms" class="tab-content">
+        <h1>Terms of Service</h1>
+        <p><strong>Last Updated:</strong> March 2026</p>
 
-<ul>
-<li>Follow Discord Terms of Service</li>
-<li>Respect all members</li>
-<li>No spam or abuse</li>
-<li>Moderators have final authority</li>
-</ul>
+        <h2>1. Acceptance of Terms</h2>
+        <p>By using SP-Studio's™ services, bots, or websites, you agree to comply with these Terms of Service.</p>
 
-<p>This verification system stores no personal data.</p>
+        <h2>2. Use of Service</h2>
+        <p>You agree not to misuse, exploit, or disrupt the service. Abuse, spam, or illegal usage may result in termination.</p>
+
+        <h2>3. User Responsibilities</h2>
+        <p>Users are responsible for their server configuration, permissions, and actions performed using the service.</p>
+
+        <h2>4. Availability</h2>
+        <p>We aim for high uptime but do not guarantee uninterrupted availability.</p>
+
+        <h2>5. Changes to Terms</h2>
+        <p>We may update these terms at any time. Continued use means acceptance of updated terms.</p>
+
+        <h2>6. Contact</h2>
+        <p>For support or legal inquiries, contact SP-Studio's™ via Discord or official channels.</p>
+    </div>
+
+    <!-- Privacy Policy -->
+    <div id="privacy" class="tab-content" style="display:none;">
+        <h1>Privacy Policy</h1>
+        <p><strong>Last Updated:</strong> March 2026</p>
+
+        <h2>1. Information We Collect</h2>
+        <p>SP-Studio's™ may collect limited data required for service functionality, including:</p>
+        <ul>
+            <li>Discord user IDs</li>
+            <li>Server IDs</li>
+            <li>Command usage data</li>
+            <li>Basic interaction logs</li>
+        </ul>
+
+        <h2>2. How We Use Information</h2>
+        <p>Collected information is used strictly to operate, maintain, and improve our services, including bot functionality, moderation systems, and uptime monitoring.</p>
+
+        <h2>3. Data Storage</h2>
+        <p>Data may be securely stored on third-party hosting providers. We take reasonable steps to protect stored information from unauthorized access.</p>
+
+        <h2>4. Data Sharing</h2>
+        <p>We do not sell, trade, or rent personal information. Data is only shared when required by law or to protect service integrity.</p>
+
+        <h2>5. User Rights</h2>
+        <p>Users may request data removal or inquiries regarding stored information through official support channels.</p>
+
+        <h2>6. Third-Party Services</h2>
+        <p>Our services may rely on platforms such as Discord or hosting providers, which have their own privacy policies.</p>
+
+        <h2>7. Policy Updates</h2>
+        <p>This Privacy Policy may be updated periodically. Continued use of our services constitutes acceptance of changes.</p>
+
+        <h2>8. Contact</h2>
+        <p>For privacy concerns or requests, contact SP-Studio's™ via official Discord support.</p>
+    </div>
+</div>
+
+<div class="footer">
+© 2026 SP-Studio's™ — All Rights Reserved
+</div>
+
+<script>
+function showTab(tabId) {
+    const tabs = document.querySelectorAll('.tab-content');
+    tabs.forEach(t => t.style.display = 'none');
+
+    document.getElementById(tabId).style.display = 'block';
+
+    const buttons = document.querySelectorAll('.tab-button');
+    buttons.forEach(b => b.classList.remove('active'));
+
+    document.querySelector(`.tab-button[onclick="showTab('${tabId}')"]`).classList.add('active');
+}
+</script>
 
 </body>
 </html>
